@@ -11,3 +11,5 @@ We found iframe on the map is useful. However most website try to refuse to show
 ### Server side
 * Optimized relay
 For large participant, current JVB is not good enough. It relay all voices and top N videos to all participants. In our app, only videos in the browser window and audios near from the local participant are need. So the other streams should be dropped at the server side. 
+* Own Server
+Currently the demo is using the alpha server of jitsi-meet. We will need to start our own server, which multiple modified JVBs.
