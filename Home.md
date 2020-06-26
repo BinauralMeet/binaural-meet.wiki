@@ -1,6 +1,6 @@
 Welcome to the jitsi-party wiki!
 
-## Loadmap
+## Roadmap
 ### Client side
 * UIs
 We need more basic functions: mute audio/video, share screen, better avatar... 
